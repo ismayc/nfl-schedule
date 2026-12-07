@@ -333,10 +333,10 @@ export const ALL_ABBRS = TEAMS.map((t) => t.abbr)
 // Conference/division membership, pulled from the standings tree (the teams feed
 // carries neither). Seeding and grouping derive from these.
 export const CONFERENCE_BY_ABBR = {
+  "MIA": "AFC",
   "BUF": "AFC",
   "NE": "AFC",
   "NYJ": "AFC",
-  "MIA": "AFC",
   "CIN": "AFC",
   "PIT": "AFC",
   "CLE": "AFC",
@@ -346,8 +346,8 @@ export const CONFERENCE_BY_ABBR = {
   "IND": "AFC",
   "TEN": "AFC",
   "LAC": "AFC",
-  "KC": "AFC",
   "DEN": "AFC",
+  "KC": "AFC",
   "LV": "AFC",
   "NYG": "NFC",
   "WSH": "NFC",
@@ -368,10 +368,10 @@ export const CONFERENCE_BY_ABBR = {
 }
 
 export const DIVISION_BY_ABBR = {
+  "MIA": "AFC East",
   "BUF": "AFC East",
   "NE": "AFC East",
   "NYJ": "AFC East",
-  "MIA": "AFC East",
   "CIN": "AFC North",
   "PIT": "AFC North",
   "CLE": "AFC North",
@@ -381,8 +381,8 @@ export const DIVISION_BY_ABBR = {
   "IND": "AFC South",
   "TEN": "AFC South",
   "LAC": "AFC West",
-  "KC": "AFC West",
   "DEN": "AFC West",
+  "KC": "AFC West",
   "LV": "AFC West",
   "NYG": "NFC East",
   "WSH": "NFC East",

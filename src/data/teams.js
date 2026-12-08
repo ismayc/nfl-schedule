@@ -361,10 +361,10 @@ export const CONFERENCE_BY_ABBR = {
   "TB": "NFC",
   "ATL": "NFC",
   "NO": "NFC",
+  "ARI": "NFC",
   "SF": "NFC",
-  "LAR": "NFC",
   "SEA": "NFC",
-  "ARI": "NFC"
+  "LAR": "NFC"
 }
 
 export const DIVISION_BY_ABBR = {
@@ -396,8 +396,8 @@ export const DIVISION_BY_ABBR = {
   "TB": "NFC South",
   "ATL": "NFC South",
   "NO": "NFC South",
+  "ARI": "NFC West",
   "SF": "NFC West",
-  "LAR": "NFC West",
   "SEA": "NFC West",
-  "ARI": "NFC West"
+  "LAR": "NFC West"
 }
